@@ -132,7 +132,7 @@ export const services: ServiceLP[] = [
     cardSubtitle: 'Websites &\nLanding Pages',
     img: '/imgs/service_web_design_pt.webp',
     badge: 'Popular',
-    metaTitle: 'Websites & Landing Pages de Alta Conversão | Agência 47',
+    metaTitle: 'Criação de Websites e Landing Pages em Lisboa | Agência 47',
     metaDescription:
       'Criamos websites e landing pages com o DNA da tua marca, focados em conversão e desempenho. Setup rápido, sem contratos longos.',
     heroLabel: 'Desenvolvimento Elite',
@@ -270,7 +270,7 @@ export const services: ServiceLP[] = [
     cardSubtitle: 'Saas, Micro-saas,\nWebApps',
     img: '/imgs/service_saas_pt.webp',
     badge: 'Inovação',
-    metaTitle: 'Desenvolvimento de SaaS e WebApps | Agência 47',
+    metaTitle: 'Desenvolvimento de SaaS e Aplicações à Medida em Lisboa | Agência 47',
     metaDescription:
       'Transformamos a tua ideia em produto digital escalável. Do MVP à plataforma final — arquitetura sólida, código limpo e foco em ROI.',
     heroLabel: 'Desenvolvimento As a Service',
@@ -1120,6 +1120,6 @@ export const servicesItemList = {
   numberOfItems: services.length,
   itemListElement: catalogServices.map((service, index) => ({
     '@type': 'ListItem', position: index + 1, name: service.cardTitle,
-    url: `https://ag47.pt/servicos/${service.slug}`,
+    url: `https://www.ag47.pt/servicos/${service.slug}`,
   })),
 }

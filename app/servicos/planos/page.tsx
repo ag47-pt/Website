@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: 'Planos e Preços | Agência 47 — Alta Performance sem Surpresas',
     description:
       'Planos de websites, SaaS e marketing digital com preços transparentes. Setup único + mensalidade. Escolhe o motor ideal para a tua marca.',
-    url: 'https://ag47.pt/servicos/planos',
+    url: 'https://www.ag47.pt/servicos/planos',
     siteName: 'Agência 47',
     locale: 'pt_PT',
     type: 'website',
@@ -31,49 +31,7 @@ export const metadata: Metadata = {
   },
 }
 
+// These are service packages with separate setup and monthly costs, not a single product price.
 export default function PlanosPage() {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: 'Planos de Serviços Digitais — Agência 47',
-    description:
-      'Planos Startup, Professional e Growth. Soluções completas com setup único e mensalidades transparentes.',
-    brand: {
-      '@type': 'Organization',
-      name: 'Agência 47',
-    },
-    offers: {
-      '@type': 'AggregateOffer',
-      offerCount: '3',
-      lowPrice: '0',
-      priceCurrency: 'EUR',
-      offers: [
-        {
-          '@type': 'Offer',
-          name: 'Plano Startup',
-          description: 'O motor inicial para o teu negócio.',
-        },
-        {
-          '@type': 'Offer',
-          name: 'Plano Professional',
-          description: 'Aceleração constante e performance elevada.',
-        },
-        {
-          '@type': 'Offer',
-          name: 'Plano Growth',
-          description: 'Domínio total do mercado e escala máxima.',
-        },
-      ],
-    },
-  }
-
-  return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <PlanosClient />
-    </>
-  )
+  return <PlanosClient />
 }

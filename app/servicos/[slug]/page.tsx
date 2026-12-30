@@ -24,13 +24,13 @@ export async function generateMetadata({
     openGraph: {
       title: service.metaTitle,
       description: service.metaDescription,
-      url: `https://ag47.pt/servicos/${service.slug}`,
+      url: `https://www.ag47.pt/servicos/${service.slug}`,
       siteName: 'Agência 47',
       locale: 'pt_PT',
       type: 'website',
       images: [
         {
-          url: `https://ag47.pt${service.img}`,
+          url: `https://www.ag47.pt${service.img}`,
           width: 1200,
           height: 630,
           alt: `${service.cardTitle} — Agência 47`,
@@ -64,13 +64,13 @@ export default async function ServicoPage({
       provider: {
         '@type': 'Organization',
         name: 'Agência 47',
-        url: 'https://ag47.pt',
+        url: 'https://www.ag47.pt',
       },
       areaServed: {
         '@type': 'Country',
         name: 'Portugal',
       },
-      url: `https://ag47.pt/servicos/${service.slug}`,
+      url: `https://www.ag47.pt/servicos/${service.slug}`,
     },
     ...(service.faqs?.length
       ? [

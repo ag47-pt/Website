@@ -239,6 +239,7 @@ function ServicosContent() {
 
         <section id="contacto" aria-labelledby="catalog-contact-title" className="max-w-3xl mx-auto px-6 pb-24 text-center scroll-mt-24">
           <h2 id="catalog-contact-title" className="text-3xl font-black mb-5">Vamos encontrar a solução para o teu negócio</h2>
+          <Link href="/desenvolvimento-web-lisboa" className="mb-5 block text-sm text-cyan-300 underline underline-offset-4">Criação de sites e software à medida em Lisboa: ofertas e prazos</Link>
           <ServiceContactLink service="Catálogo de serviços AG47" className="inline-flex rounded-full bg-white text-black px-8 py-4 font-bold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Falar connosco →</ServiceContactLink>
         </section>
 
