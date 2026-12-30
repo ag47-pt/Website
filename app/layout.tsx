@@ -22,10 +22,10 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Agência 47 | Websites, SaaS & Marketing Digital em Portugal",
+  title: "AG47 | Websites, Aplicações e Software à Medida em Lisboa",
   description:
-    "Catapultamos o teu negócio para o próximo nível. Criamos websites de conversão, SaaS, Social Media e Tráfego Pago com o DNA da tua marca.",
-  metadataBase: new URL("https://ag47.pt"),
+    "Criação de websites, landing pages, aplicações web, SaaS e software à medida para empresas em Lisboa e Portugal. Consulte serviços, preços iniciais e peça orçamento.",
+  metadataBase: new URL("https://www.ag47.pt"),
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "Agência 47 | Websites, SaaS & Marketing Digital",
     description:
       "Websites, SaaS, Social Media e Tráfego Pago. Experiência imersiva 3D que reflete a essência da tua marca.",
-    url: "https://ag47.pt",
+    url: "https://www.ag47.pt",
     siteName: "Agência 47",
     locale: "pt_PT",
     type: "website",
@@ -90,16 +90,18 @@ export const metadata: Metadata = {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
+  '@id': 'https://www.ag47.pt/#organization',
   name: 'Agência 47',
-  url: 'https://ag47.pt',
-  logo: 'https://ag47.pt/favicon.ico',
+  alternateName: 'AG47',
+  url: 'https://www.ag47.pt',
+  logo: 'https://www.ag47.pt/favicon.ico',
   description:
-    'Agência digital especializada em websites de conversão, SaaS, Social Media e Tráfego Pago em Portugal.',
+    'Desenvolvimento de websites, landing pages, aplicações web, SaaS, software à medida e automação para negócios em Lisboa e Portugal.',
+  areaServed: [{ '@type': 'City', name: 'Lisboa' }, { '@type': 'Country', name: 'Portugal' }],
   address: {
     '@type': 'PostalAddress',
     addressCountry: 'PT',
   },
-  sameAs: [],
 }
 
 import { ThemeProvider } from "@/context/ThemeContext";
@@ -117,6 +119,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
+        <link rel="describedby" href="/llms.txt" type="text/plain" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

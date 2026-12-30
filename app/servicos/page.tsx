@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: 'Serviços Digitais, IA & Automação | Agência 47',
     description:
       'Explora websites, SaaS, conteúdo, tráfego pago, IA, restauração e digitalização de negócios em Portugal.',
-    url: 'https://ag47.pt/servicos',
+    url: 'https://www.ag47.pt/servicos',
     siteName: 'Agência 47',
     locale: 'pt_PT',
     type: 'website',

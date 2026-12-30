@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/date', '/laura'],
       },
     ],
-    sitemap: 'https://ag47.pt/sitemap.xml',
-    host: 'https://ag47.pt',
+    sitemap: 'https://www.ag47.pt/sitemap.xml',
+    host: 'https://www.ag47.pt',
   }
 }
